@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Mastery Program | Free 16-Week Course</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero .tagline {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero .badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .feature {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Signup Section */
+        .signup-section {
+            background: white;
+            padding: 60px 0;
+            margin-top: 40px;
+        }
+
+        .signup-container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .signup-container h2 {
+            font-size: 2rem;
+            color: #1f2937;
+            margin-bottom: 15px;
+        }
+
+        .signup-container p {
+            color: #6b7280;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .signup-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .form-group {
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #374151;
+            font-weight: 500;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 16px 32px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Curriculum Preview */
+        .curriculum {
+            background: #f9fafb;
+            padding: 80px 0;
+        }
+
+        .curriculum h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1f2937;
+            margin-bottom: 50px;
+        }
+
+        .weeks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .week-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .week-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .week-number {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .week-card h3 {
+            color: #1f2937;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .week-card p {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1f2937;
+            margin-bottom: 50px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial {
+            background: #f9fafb;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .testimonial p {
+            color: #4b5563;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            color: #1f2937;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            background: #1f2937;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.1rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <span class="badge">🎓 100% FREE COURSE</span>
+            <h1>AI Agent Mastery Program</h1>
+            <p class="tagline">Master the art of building AI Agents from scratch<br>16 weeks · 80 lessons · Hands-on projects</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">📚</div>
+                    <h3>80 Daily Lessons</h3>
+                    <p>Structured content Monday through Friday for 16 weeks</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Hands-on Projects</h3>
+                    <p>Build real agents with modern frameworks</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Evaluation</h3>
+                    <p>Get personalized feedback on every submission</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📜</div>
+                    <h3>Certification</h3>
+                    <p>Earn your certificate upon program completion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section class="signup-section">
+        <div class="container">
+            <div class="signup-container">
+                <h2>🚀 Enroll Now</h2>
+                <p>Receive your first lesson tomorrow. No cost, no commitment.</p>
+                
+                <form class="signup-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">What is your experience level with AI?</label>
+                        <input type="text" id="experience" name="experience" placeholder="Beginner, Intermediate, Advanced...">
+                    </div>
+                    <button type="submit" class="btn-primary">Start My Mastery Journey →</button>
+                </form>
+                
+                <p style="margin-top: 20px; font-size: 0.9rem;">
+                    🔒 We respect your privacy. You can unsubscribe at any time.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Preview -->
+    <section class="curriculum">
+        <div class="container">
+            <h2>📋 Curriculum</h2>
+            <div class="weeks-grid">
+                <div class="week-card">
+                    <span class="week-number">WEEK 1</span>
+                    <h3>Fundamentals and Agent Mindset</h3>
+                    <p>Agent paradigm, observe-think-act cycle, types of agents</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 2</span>
+                    <h3>Agent Architecture</h3>
+                    <p>Essential components, memory systems, planning</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 3</span>
+                    <h3>Language Models as Core</h3>
+                    <p>LLMs, prompt engineering, context management</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 4</span>
+                    <h3>Tools and Functions</h3>
+                    <p>Tool use, tool design, API integration</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 5</span>
+                    <h3>Memory and Persistence</h3>
+                    <p>Vector databases, long-term memory</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 6</span>
+                    <h3>Planning and Reasoning</h3>
+                    <p>Chain-of-Thought, ReAct, Tree of Thoughts</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 7</span>
+                    <h3>Multi-Agent Systems</h3>
+                    <p>Coordination, communication, conflict resolution</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 8</span>
+                    <h3>Modern Frameworks</h3>
+                    <p>LangChain, LangGraph, CrewAI, AutoGPT</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 9</span>
+                    <h3>Prototype Building</h3>
+                    <p>Methodology, rapid iteration, debugging</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 10</span>
+                    <h3>Enterprise Use Cases</h3>
+                    <p>Customer service, data analysis, automation</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 11</span>
+                    <h3>Security and Ethics</h3>
+                    <p>Prompt injection, privacy, ethical considerations</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 12</span>
+                    <h3>Optimization and Scalability</h3>
+                    <p>Costs, latency, caching, scalability</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 13</span>
+                    <h3>Interfaces and UX</h3>
+                    <p>Interaction design, conversational interfaces</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 14</span>
+                    <h3>Deployment and Production</h3>
+                    <p>Preparation, containerization, monitoring</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 15</span>
+                    <h3>Advanced Integrations</h3>
+                    <p>Legacy systems, webhooks, cloud</p>
+                </div>
+                <div class="week-card">
+                    <span class="week-number">WEEK 16</span>
+                    <h3>Final Project</h3>
+                    <p>MVP, testing, documentation, certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>💬 What Our Students Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-avatar">A</div>
+                    <p>"I finally understood how AI agents work from the inside. The hands-on approach makes all the difference."</p>
+                    <div class="testimonial-author">Alex Martinez - Developer</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-avatar">C</div>
+                    <p>"From zero to building my own agent in 16 weeks. The AI evaluation helped me improve every day."</p>
+                    <div class="testimonial-author">Chris Lopez - Engineer</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-avatar">M</div>
+                    <p>"The best free course I've taken. The content is well-structured and up-to-date."</p>
+                    <div class="testimonial-author">Maria Gonzalez - Product Manager</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 AI Agent Mastery Program. Free course for the community.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Built with 💜 for the future of AI</p>
+        </div>
+    </footer>
+</body>
+</html>
